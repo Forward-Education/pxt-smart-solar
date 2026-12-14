@@ -10,6 +10,7 @@
     "files": [
         "README.md",
         "curriculum/general-assets/blank-solar-project.md",
+        "curriculum/ms-solartracking/sun-tracking-solar-panel-combined.md",
         "curriculum/ms-solartracking/use.md",
         "curriculum/ms-solartracking/modify.md",
         "curriculum/projects/current-monitor/tutorial.md",
